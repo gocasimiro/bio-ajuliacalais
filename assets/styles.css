@@ -495,9 +495,8 @@ section:last-of-type{margin-bottom:0}
   .links--single{grid-template-columns:1fr}
 
   /* sobrando um item ímpar no fim, ele ocupa a linha toda — sem buraco.
-     Na aba de parceiros não: lá todas as marcas têm o mesmo tamanho. */
-  .page--home .links > :last-child:nth-child(odd),
-  .coupons > :last-child:nth-child(odd){grid-column:1 / -1}
+     Só na home: nas abas de cupons e parceiros todos os blocos têm o mesmo tamanho. */
+  .page--home .links > :last-child:nth-child(odd){grid-column:1 / -1}
 }
 
 /* ═══════════════ GRADE: DESKTOP ≥ 1024px ═══════════════ */
