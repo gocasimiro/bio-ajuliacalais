@@ -137,12 +137,18 @@ section.wall,section.wall:last-of-type{margin:0}
 .marcas li:last-child::after{content:none}
 .marcas span{transition:color .7s ease-in-out}
 .marcas span.aceso{color:var(--terra)}
+.marcas a{text-decoration:none; text-underline-offset:.14em; text-decoration-thickness:2px}
+.marcas a:hover,.marcas a:focus-visible{text-decoration-line:underline; text-decoration-color:var(--terra)}
 
 /* fechamento */
 .fim{text-align:center}
 .fim .title{font-size:clamp(42px,8vw,96px); margin:24px auto 0; max-width:12ch}
 .btn--grande{margin-top:52px; font-size:16px; padding:26px 52px; box-shadow:0 16px 30px -12px rgba(30,8,0,.6)}
-.fim__email{font-family:var(--f-ui); font-size:15px; margin-top:18px !important; user-select:all}
+button.btn{border:0; cursor:pointer; line-height:1.55}
+.fim__aviso{font-family:var(--f-ui); font-size:15px; font-weight:600; min-height:24px; margin-top:14px !important}
+.fim__email{font-family:var(--f-ui); font-size:15px; margin-top:4px !important; user-select:all}
+.fim__abrir{display:flex; flex-wrap:wrap; justify-content:center; gap:4px 28px; margin-top:10px !important; font-family:var(--f-ui); font-size:13px}
+.fim__abrir a{padding:8px 0; text-underline-offset:3px; opacity:.9}
 .fim__contatos{display:flex; flex-wrap:wrap; justify-content:center; gap:14px 40px; margin-top:64px !important; padding-top:30px; border-top:1px solid rgba(251,248,222,.35); font-family:var(--f-ui); font-size:15px}
 .mk .foot{max-width:1100px; margin:0 auto; padding:24px clamp(20px,5vw,48px) 36px; border:0}
 
