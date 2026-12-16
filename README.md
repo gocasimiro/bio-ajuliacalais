@@ -103,7 +103,7 @@ grep -rn 'data-todo\|TODO(' --include='*.html' --include='*.txt' --include='*.xm
 | — | nada pendente no momento |
 
 **Já estão reais e funcionando:** e-mail, Instagram, os 9 cupons de desconto,
-as 20 marcas parceiras e o media kit em PDF.
+as 23 marcas parceiras e o media kit em PDF.
 
 ### Endereços conferidos
 
