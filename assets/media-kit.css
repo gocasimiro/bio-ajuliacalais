@@ -84,7 +84,10 @@ section.wall,section.wall:last-of-type{margin:0}
 .destaque{font-family:var(--f-display); font-size:clamp(24px,3vw,32px); line-height:1.25; border-left:4px solid var(--accent); padding-left:18px; margin-top:30px !important}
 
 /* formatos: uma linha por jeito de trabalhar */
-.formatos{list-style:none; padding:0; margin:52px 0 0; border-bottom:1px solid rgba(251,248,222,.4)}
+/* frase de abertura dos formatos: texto corrido, com o complemento da ideia em dourado */
+.mk .lead--frase{font-family:var(--f-display); font-size:clamp(19.5px,1.8vw,26px); line-height:1.5; max-width:34em; margin-top:clamp(24px,2.6vw,36px) !important; text-wrap:pretty}
+.lead--frase em{font-style:italic; color:#FFCB57}
+.formatos{list-style:none; padding:0; margin:clamp(48px,5.5vw,76px) 0 0; border-bottom:1px solid rgba(251,248,222,.4)}
 .formatos > li{border-top:1px solid rgba(251,248,222,.4); padding:38px 0; display:grid; gap:18px}
 .formatos h3{font-family:var(--f-display); font-size:clamp(30px,4.2vw,50px); line-height:1.08; text-wrap:balance}
 .formatos p{font-size:18px; line-height:1.55}
