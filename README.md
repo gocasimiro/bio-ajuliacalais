@@ -14,6 +14,7 @@ identidade visual herdada do Media Kit 2026 (creme, marrom, terracota e limão).
 index.html                    home
 cupons-de-desconto/index.html aba de cupons (com botão de copiar o código)
 parceiros/index.html          aba de marcas parceiras
+media-kit/index.html          media kit em HTML (números e marcas são editados aqui)
 links-de-produtos/index.html  redireciona para o destaque LINKS do Instagram
 404.html                      erro amigável
 robots.txt / sitemap.xml
@@ -55,17 +56,15 @@ número muda: trocar o endereço na home e em `links-de-produtos/index.html`.
 
 ---
 
-## O media kit em PDF
+## O media kit
 
-O botão "Media Kit 2026" da home abre:
+O botão "Media Kit" da home abre a página `media-kit/`. Números, data de
+atualização e marcas são editados no HTML dela (marca nova entra na home, em
+`parceiros/` e em `media-kit/`). O visual da página fica em
+`assets/media-kit.css` e `assets/media-kit.js`.
 
-```
-assets/media-kit/media-kit-julia-calais-2026.pdf
-```
-
-Para atualizar, basta substituir o arquivo mantendo **o mesmo nome** e dar push —
-o link não muda. Se o nome mudar (ex.: kit de 2027), trocar também o `href` do
-botão no `index.html`.
+O PDF antigo continua em `assets/media-kit/media-kit-julia-calais-2026.pdf`,
+sem link no site, para não quebrar endereços já enviados.
 
 ---
 
